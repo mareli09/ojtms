@@ -170,11 +170,11 @@
 </nav>
 
 <!-- ===== HERO SECTION ===== -->
-<section id="home" class="py-5" style="background: linear-gradient(135deg, var(--ojtms-red) 0%, var(--ojtms-dark-red) 100%); color:white;">
+<section id="home" class="py-5" style="background: white; color:#d32f2f;">
 <div class="container text-center">
     <h1 class="display-4 fw-bold mb-3">AI-Assisted OJT Monitoring System</h1>
     <p class="lead mb-4">Streamline On-the-Job Training Management with Intelligent Analytics</p>
-    <a href="/login" class="btn btn-light btn-lg fw-bold">Get Started</a>
+    <a href="/login" class="btn btn-danger btn-lg fw-bold">Get Started</a>
 </div>
 </section>
 
