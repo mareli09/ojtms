@@ -5,6 +5,8 @@
 @section('sidebar')
     <a href="/admin/dashboard" class="nav-link active"><i class="bi bi-speedometer2"></i> Dashboard</a>
     <a href="/admin/users" class="nav-link"><i class="bi bi-people"></i> User Management</a>
+    <a href="/admin/cms" class="nav-link"><i class="bi bi-gear"></i> CMS Settings</a>
+    <a href="/admin/cms/announcements" class="nav-link"><i class="bi bi-megaphone"></i> Announcements</a>
     <a href="/admin/reports" class="nav-link"><i class="bi bi-file-earmark-pdf"></i> Reports</a>
 @endsection
 

@@ -5,8 +5,11 @@ use App\Http\Controllers\{
     AuthController, AdminController, FacultyController,
     StudentController, DocumentController, DTRController,
     CalendarController, IncidentController, ReflectionController,
-    AIChatController, AnalyticsController
+    AIChatController, AnalyticsController, LandingController, CMSController
 };
+
+// Landing Page Route
+Route::get('/', [LandingController::class, 'index'])->name('landing');
 
 // Authentication Routes
 Route::get('/login', [AuthController::class, 'showLogin'])->name('login');
@@ -20,6 +23,14 @@ Route::middleware('admin')->prefix('admin')->group(function () {
     Route::get('/dashboard', [AdminController::class, 'dashboard'])->name('admin.dashboard');
     Route::resource('/users', AdminController::class);
     Route::get('/reports', [AdminController::class, 'reports']);
+    
+    // CMS Management Routes
+    Route::get('/cms', [CMSController::class, 'index'])->name('cms.index');
+    Route::post('/cms/settings', [CMSController::class, 'updateSettings'])->name('cms.settings.update');
+    Route::get('/cms/announcements', [CMSController::class, 'announcements'])->name('cms.announcements');
+    Route::post('/cms/announcements', [CMSController::class, 'storeAnnouncement'])->name('cms.announcements.store');
+    Route::delete('/cms/announcements/{announcement}', [CMSController::class, 'destroyAnnouncement'])->name('cms.announcements.destroy');
+    Route::post('/cms/announcements/{announcement}/toggle', [CMSController::class, 'toggleAnnouncement'])->name('cms.announcements.toggle');
 });
 
 // Faculty Routes

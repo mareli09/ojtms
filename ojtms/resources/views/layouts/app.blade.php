@@ -9,17 +9,17 @@
     <script src="https://cdn.jsdelivr.net/npm/chart.js@3.9.1/dist/chart.min.js"></script>
     <style>
         body { font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif; background-color: #f8f9fa; }
-        .sidebar { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); min-height: 100vh; padding: 20px 0; }
+        .sidebar { background: linear-gradient(135deg, #d32f2f 0%, #b71c1c 100%); min-height: 100vh; padding: 20px 0; }
         .sidebar .nav-link { color: rgba(255,255,255,.8); padding: 10px 20px; border-left: 3px solid transparent; }
         .sidebar .nav-link:hover, .sidebar .nav-link.active { background: rgba(255,255,255,.1); color: #fff; border-left-color: #fff; }
         .main-content { padding: 30px 20px; }
         .card { border: none; box-shadow: 0 2px 8px rgba(0,0,0,.1); border-radius: 10px; margin-bottom: 20px; }
-        .card-header { background: linear-gradient(135deg, #667eea 0%, #764ba2 100%); color: white; font-weight: 600; border-radius: 10px 10px 0 0; }
-        .btn-primary { background: #667eea; border: none; }
-        .btn-primary:hover { background: #764ba2; }
+        .card-header { background: linear-gradient(135deg, #d32f2f 0%, #b71c1c 100%); color: white; font-weight: 600; border-radius: 10px 10px 0 0; }
+        .btn-primary { background: #d32f2f; border: none; }
+        .btn-primary:hover { background: #b71c1c; }
         .badge-status-active { background-color: #28a745; }
         .badge-status-inactive { background-color: #dc3545; }
-        .progress-bar { background: linear-gradient(90deg, #667eea 0%, #764ba2 100%); }
+        .progress-bar { background: linear-gradient(90deg, #d32f2f 0%, #b71c1c 100%); }
         @media (max-width: 768px) {
             .sidebar { display: none; }
             .sidebar.show { display: block; position: absolute; width: 100%; z-index: 1000; }
