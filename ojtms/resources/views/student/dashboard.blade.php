@@ -10,6 +10,8 @@
     <a href="/student/incidents" class="nav-link"><i class="bi bi-exclamation-triangle"></i> Incidents</a>
     <a href="/student/reflections" class="nav-link"><i class="bi bi-chat-left"></i> Reflections</a>
     <a href="/student/chat" class="nav-link"><i class="bi bi-robot"></i> AI Assistant</a>
+    <hr class="my-2">
+    <a href="/student/submissions/register" class="nav-link"><i class="bi bi-form-check"></i> Submissions</a>
 @endsection
 
 @section('content')

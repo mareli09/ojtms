@@ -31,6 +31,13 @@ class Student extends Model
     public function internship() { return $this->hasOne(Internship::class); }
     public function calendarEntries() { return $this->hasMany(InternshipCalendar::class); }
 
+    // Enhanced submission workflow relationships
+    public function registrationCard() { return $this->hasOne(RegistrationCard::class); }
+    public function medicalCertificate() { return $this->hasOne(MedicalCertificate::class); }
+    public function ojtKitReceipt() { return $this->hasOne(OJTKitReceipt::class); }
+    public function waiver() { return $this->hasOne(Waiver::class); }
+    public function reports() { return $this->hasMany(ODTReport::class); }
+
     public function remainingHours()
     {
         $required = 500;

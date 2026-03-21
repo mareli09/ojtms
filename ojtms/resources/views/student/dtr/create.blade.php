@@ -4,7 +4,14 @@
 
 @section('sidebar')
     <a href="/student/dashboard" class="nav-link"><i class="bi bi-speedometer2"></i> Dashboard</a>
+    <a href="/student/documents" class="nav-link"><i class="bi bi-file-earmark"></i> Documents</a>
     <a href="/student/dtr" class="nav-link active"><i class="bi bi-calendar-check"></i> DTR Records</a>
+    <a href="/student/calendar" class="nav-link"><i class="bi bi-calendar"></i> My Calendar</a>
+    <a href="/student/incidents" class="nav-link"><i class="bi bi-exclamation-triangle"></i> Incidents</a>
+    <a href="/student/reflections" class="nav-link"><i class="bi bi-chat-left"></i> Reflections</a>
+    <a href="/student/chat" class="nav-link"><i class="bi bi-robot"></i> AI Assistant</a>
+    <hr class="my-2">
+    <a href="/student/submissions/register" class="nav-link"><i class="bi bi-form-check"></i> Submissions</a>
 @endsection
 
 @section('content')
